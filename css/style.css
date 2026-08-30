@@ -1,0 +1,820 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* geral */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #EDE3D4;
+    color: #4F4030;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+header {
+    background-color: #5E4B3C;
+    color: #FFFDF9;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #A67C52;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+.logo h1 {
+    color: #D4A373;
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.logo p {
+    color: #FFFDF9;
+    font-size: 15px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: #FFFDF9;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.ativo {
+    background-color: #A67C52;
+    color: #FFFFFF;
+}
+
+
+/* banner */
+
+.banner {
+    padding: 80px 10%;
+    background: linear-gradient(135deg, #EDE3D4, #E5D4BF);
+}
+
+.banner-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.banner-texto {
+    max-width: 590px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #A67C52;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.banner h2 {
+    color: #5E4B3C;
+    font-size: clamp(2.2rem, 5vw, 4.2rem);
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.banner-texto > p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.data-evento {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 20px;
+}
+
+.data-evento strong {
+    color: #5E4B3C;
+}
+
+.data-evento span {
+    color: #A67C52;
+    font-weight: bold;
+}
+
+
+/* botão */
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+
+    background-color: #A67C52;
+    color: #FFFDF9;
+
+    border: 2px solid #A67C52;
+    border-radius: 30px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5E4B3C;
+    border-color: #5E4B3C;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   CONTADOR
+======================================== */
+
+.contador-area {
+    min-width: 460px;
+    padding: 35px;
+
+    text-align: center;
+
+    background-color: #5E4B3C;
+    color: #FFFDF9;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.contador-topo {
+    color: #D4A373;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.contador-area h3 {
+    font-size: 27px;
+    margin: 12px 0 25px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.countdown div {
+    background-color: #4F4030;
+    border: 1px solid #A67C52;
+    border-radius: 12px;
+
+    padding: 14px 10px;
+    min-width: 82px;
+}
+
+.countdown strong {
+    display: block;
+
+    color: #FFFDF9;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 38px;
+}
+
+.countdown span {
+    color: #D4A373;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.contador-area > p {
+    margin-top: 18px;
+    color: #EDE3D4;
+    font-size: 13px;
+}
+
+
+/* destaque*/
+
+.destaques {
+    padding: 65px 10%;
+}
+
+.destaques h2 {
+    color: #A67C52;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+
+/* subtítulo */
+
+.subtitulo {
+    color: #4F4030;
+    text-align: center;
+    margin-top: -20px;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+
+/* cards */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    width: 280px;
+
+    background-color: #FFFFFF;
+
+    padding: 28px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.14);
+}
+
+.card .icone {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #5E4B3C;
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #4F4030;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card p strong {
+    color: #A67C52;
+}
+
+
+/* img autor */
+
+.autor {
+    width: 100px;
+    height: 100px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    border: 4px solid #EDE3D4;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+.card:hover .autor {
+    transform: scale(1.08);
+}
+
+
+/* seção autor */
+
+.autores-evento {
+    padding: 65px 10%;
+}
+
+.autores-evento h2 {
+    color: #A67C52;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.autores-evento .subtitulo {
+    margin-bottom: 35px;
+}
+
+
+.chamada {
+    margin: 0 10% 65px;
+    padding: 45px;
+
+    text-align: center;
+
+    background-color: #E5D4BF;
+
+    border-radius: 18px;
+}
+
+.chamada h2 {
+    color: #5E4B3C;
+    font-size: 32px;
+}
+
+.chamada p {
+    margin-top: 8px;
+}
+
+
+/* evento */
+
+.pagina {
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 75px 20px 45px;
+
+    text-align: center;
+}
+
+.pagina h2 {
+    color: #5E4B3C;
+
+    font-size: 48px;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+.pagina h2 span {
+    color: #A67C52;
+}
+
+.pagina p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* info evento */
+
+.informacoes {
+    max-width: 900px;
+
+    margin: 20px auto 50px;
+
+    padding: 0 20px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+}
+
+.info-principal {
+    background-color: #FFFFFF;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.info-principal h2 {
+    color: #A67C52;
+
+    margin-bottom: 18px;
+}
+
+.info-principal p {
+    margin: 12px 0;
+
+    line-height: 1.6;
+}
+
+
+
+.beneficios {
+    padding: 65px 10%;
+}
+
+.beneficios h2 {
+    color: #A67C52;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+.voltar {
+    text-align: center;
+
+    padding-bottom: 70px;
+}
+
+
+/* contato */
+
+.contato {
+    max-width: 950px;
+
+    margin: 60px auto;
+
+    padding: 40px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    background-color: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.contato-info h2 {
+    color: #A67C52;
+
+    margin-bottom: 15px;
+}
+
+.contato-info > p {
+    line-height: 1.6;
+}
+
+.dados {
+    margin-top: 25px;
+}
+
+.dados p {
+    margin: 12px 0;
+}
+
+.redes {
+    margin-top: 25px;
+}
+
+.redes p {
+    margin-bottom: 8px;
+}
+
+.redes a {
+    display: inline-block;
+
+    margin: 8px 8px 0 0;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    background-color: #EDE3D4;
+
+    color: #5E4B3C;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    background-color: #A67C52;
+    color: #FFFFFF;
+}
+
+
+/* formulário */
+
+form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+form label {
+    margin-top: 5px;
+
+    color: #5E4B3C;
+
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #D9C9B5;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    color: #4F4030;
+
+    background-color: #FFFDF9;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #A67C52;
+
+    box-shadow:
+        0 0 8px rgba(166, 124, 82, 0.20);
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .btn {
+    width: max-content;
+
+    border: none;
+}
+
+#resposta {
+    color: #6C8A55;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    margin-top: 10px;
+}
+
+
+/* footer */
+
+footer {
+    background-color: #5E4B3C;
+
+    color: #FFFDF9;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: auto;
+
+    border-top: 3px solid #A67C52;
+}
+
+footer p + p {
+    margin-top: 5px;
+
+    color: #D4A373;
+}
+
+
+@media (max-width: 850px) {
+
+    .banner-conteudo {
+        flex-direction: column;
+
+        gap: 40px;
+    }
+
+    .banner-texto {
+        max-width: 700px;
+
+        text-align: center;
+    }
+
+    .data-evento {
+        align-items: center;
+    }
+
+    .contador-area {
+        min-width: 0;
+
+        width: 100%;
+
+        max-width: 600px;
+    }
+
+    .informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .contato {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .card {
+        width: 280px;
+    }
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 15px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .logo p {
+        font-size: 13px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+
+        padding: 8px 10px;
+    }
+
+    .banner {
+        padding: 55px 6%;
+    }
+
+    .banner-conteudo {
+        gap: 35px;
+    }
+
+    .banner h2 {
+        font-size: 2.4rem;
+    }
+
+    .banner-texto > p {
+        font-size: 15px;
+    }
+
+    .contador-area {
+        padding: 25px 10px;
+
+        width: 100%;
+    }
+
+    .contador-area h3 {
+        font-size: 24px;
+    }
+
+    .countdown {
+        gap: 5px;
+    }
+
+    .countdown div {
+        min-width: 0;
+
+        flex: 1;
+
+        padding: 12px 5px;
+    }
+
+    .countdown strong {
+        font-size: 25px;
+    }
+
+    .countdown span {
+        font-size: 8px;
+    }
+
+    .destaques,
+    .beneficios,
+    .autores-evento {
+        padding: 50px 6%;
+    }
+
+    .destaques h2,
+    .beneficios h2,
+    .autores-evento h2 {
+        font-size: 25px;
+    }
+
+    .subtitulo {
+        font-size: 14px;
+    }
+
+    .cards {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+
+        max-width: 330px;
+    }
+
+    .chamada {
+        margin: 0 6% 50px;
+
+        padding: 35px 20px;
+    }
+
+    .chamada h2 {
+        font-size: 27px;
+    }
+
+    .pagina {
+        padding: 55px 20px 40px;
+    }
+
+    .pagina h2 {
+        font-size: 37px;
+    }
+
+    .pagina p {
+        font-size: 15px;
+    }
+
+    .contato {
+        margin: 35px 15px;
+
+        padding: 25px;
+    }
+
+    .info-principal {
+        padding: 25px;
+    }
+
+    footer {
+        padding: 20px 15px;
+
+        font-size: 13px;
+    }
+}
+
